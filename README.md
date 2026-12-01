@@ -7,7 +7,10 @@ A lightweight, 100% offline **Always-On Display (AOD)** Android app built with *
 ## Screenshots
 
 <p align="center">
-  <img src="docs/screenshots/home.png" alt="Prayer AOD Home Screen" width="280" />
+  <img src="docs/screenshots/aod.jpg" alt="AOD Screen" width="210" />
+  <img src="docs/screenshots/home.jpg" alt="Home & Permissions" width="210" />
+  <img src="docs/screenshots/prayers.jpg" alt="Prayer Times & Location" width="210" />
+  <img src="docs/screenshots/power.jpg" alt="Power & Schedule" width="210" />
 </p>
 
 ---
