@@ -1,0 +1,15 @@
+Prayer AOD is a lightweight, 100% offline Always-On Display (AOD) for Android built with Kotlin and Jetpack Compose.
+
+Features:
+* Pure #000000 AMOLED display with 1-minute static updates and minute-by-minute burn-in pixel shifting.
+* iOS-inspired tall outline Liquid Glass clock with circular colon dots, date, and battery percentage.
+* All 5 daily prayer times (Fajr, Dhuhr, Asr, Maghrib, Isha) calculated 100% offline using pure Kotlin astronomical math, with the current prayer highlighted.
+* Supports MWL, ISNA, Umm al-Qura, Karachi, Egyptian, and Moonsighting calculation methods, plus Standard and Hanafi Asr.
+* Auto (Coarse) city detection or offline Manual City selection.
+* Monochrome notification icons and minimal media playback controls (with album art) via NotificationListenerService.
+* Auto Brightness (light sensor) or manual brightness slider (25% - 100%).
+* Debounced Pocket Mode (proximity sensor) and custom Active Schedule hours.
+* Always On or 20s Timeout mode (goes pure black after 20s and wakes for 20s on new notifications).
+
+Privacy:
+Prayer AOD has no INTERNET permission. All prayer calculations, settings, and diagnostics stay strictly on your device.

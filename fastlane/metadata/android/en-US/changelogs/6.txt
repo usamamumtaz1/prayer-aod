@@ -1,0 +1,8 @@
+v2.4:
+- System-bound screen-off monitoring with 10-minute keepalive heartbeat
+- Pure #000000 AMOLED UI with outline Liquid Glass clock and all 5 daily prayers
+- 100% offline prayer calculation (MWL, ISNA, Umm al-Qura, Karachi, Egyptian, Moonsighting)
+- Auto Brightness (light sensor) and debounced Pocket Mode
+- 20s Timeout mode with pure-black sleep and notification wake
+- Minimal AOD media controls with album art thumbnail
+- Persisted event log diagnostics with Copy/Share buttons
